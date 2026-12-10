@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tentang · Ekspedisi NAT</title>
+<link rel="stylesheet" href="gaya/utama.css">
+</head>
+<body>
+<a class="lompat" href="#isi">Langsung ke isi</a>
+<header class="kop-situs">
+  <div class="kop-atas">
+    <a class="merek" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" fill="#2f5d50"/><rect x="5" y="5" width="30" height="30" fill="#fbf6e9"/><rect x="9" y="12" width="22" height="16" fill="#a83a2e"/><path d="M9 13l11 8 11-8" stroke="#fbf6e9" stroke-width="2.2" fill="none"/></svg><span>Ekspedisi <b>NAT</b></span></a>
+    <span class="kop-kode">P8 · XI TKJ</span>
+    <button type="button" class="tombol-suara" id="tbl-suara" aria-pressed="true" aria-label="Suara"></button>
+  </div>
+  <nav class="tab-map" aria-label="Menu"><a href="index.html">Depan</a><a href="hal-petunjuk.html">Petunjuk</a><a href="hal-materi.html">Materi</a><a href="hal-peta.html">Loket</a><a href="hal-kuis.html">Kuis</a><a href="hal-hasil.html">Hasil</a><a href="hal-tentang.html" aria-current="page">Tentang</a><a href="hal-pengaturan.html">Atur</a></nav>
+</header>
+<main id="isi" class="map-isi">
+<div class="kop-resi">
+  <a class="tombol tombol-garis tombol-mini" href="index.html"><span data-ikon="kembali"></span> Depan</a>
+  <h1>Tentang Media</h1>
+  <span class="no-resi">P8 · v1.0</span><span class="barkode" aria-hidden="true"></span>
+</div>
+<section class="lembar resi">
+  <span class="cap-pos">Identitas</span>
+  <dl class="identitas">
+    <dt>Judul</dt><dd>Ekspedisi NAT: Antar Paket Data dari Lab ke Internet</dd>
+    <dt>Jenis</dt><dd>Media belajar interaktif HTML5 (game edukasi), jalan offline di browser</dd>
+    <dt>Mapel</dt><dd>Konsentrasi Keahlian TJKT, elemen Konfigurasi Perangkat Jaringan</dd>
+    <dt>Kelas / Fase</dt><dd>XI TKJ / Fase F, semester genap</dd>
+    <dt>Topik</dt><dd>NAT dan Internet Gateway di MikroTik (RouterOS v7): connection tracking, srcnat (masquerade, src-nat), dstnat (port forwarding), analisis gangguan</dd>
+    <dt>Pengguna</dt><dd>Peserta didik XI TKJ SMK Negeri 1 Sawit, buat belajar mandiri sebelum atau sesudah praktik di lab</dd>
+    <dt>Pembuat</dt><dd><b>Rifat Saifulloh</b>, Pendidikan Teknik Informatika dan Komputer, FKIP Universitas Sebelas Maret (Tim MBKM MIKRO-NET)</dd>
+    <dt>Sumber</dt><dd>Modul Ajar MIKRO-NET Pertemuan 8: NAT dan Internet Gateway pada MikroTik (plus bahan bacaan siswa); dokumentasi RouterOS (NAT, Connection tracking); RFC 1918 dan RFC 3022</dd>
+    <dt>Versi</dt><dd class="resi-no">1.0 · 2026</dd>
+  </dl>
+</section>
+<section class="lembar">
+  <h2>Capaian pembelajaran</h2>
+  <p>Peserta didik mampu menerapkan konfigurasi perangkat jaringan, baik yang menggunakan kabel UTP, nirkabel/wireless, maupun fiber optic, termasuk penggunaan perangkat MikroTik.</p>
+  <h2>Tujuan pembelajaran</h2>
+  <ol class="bernomor">
+    <li>Menjelaskan beda IP privat dan publik, fungsi NAT, dan peran router sebagai internet gateway. <i>(Loket 1, 4)</i></li>
+    <li>Menjelaskan cara connection tracking mengembalikan balasan ke klien yang tepat. <i>(Loket 1, 4, 6)</i></li>
+    <li>Mengonfigurasi internet gateway lengkap di MikroTik: WAN, default route, DNS, DHCP server LAN, NAT masquerade. <i>(Loket 3)</i></li>
+    <li>Membedakan dan mengonfigurasi srcnat masquerade dan src-nat sesuai jenis alamat WAN. <i>(Loket 4, 6)</i></li>
+    <li>Mengonfigurasi dstnat (port forwarding) supaya layanan di LAN bisa diakses dari luar, lalu mengujinya. <i>(Loket 2, 5)</i></li>
+    <li>Menganalisis dan memperbaiki masalah internet gateway dan NAT sesuai SOP. <i>(Loket 3, 5)</i></li>
+    <li>Teliti dan hati-hati sama risiko keamanan waktu membuka layanan ke internet. <i>(Loket 2, 5)</i></li>
+  </ol>
+</section>
+<section class="lembar">
+  <h2>Catatan</h2>
+  <p>Alamat yang dipakai ikut topologi praktik di modul ajar: segmen "ISP" tiruan 10.10.10.0/24 (R-ISP 10.10.10.1), WAN kelompok 1 10.10.10.11, LAN 192.168.10.0/24. Di lab, 10.10.10.x dianggap alamat "publik" tiruan walaupun aslinya masuk rentang privat.</p>
+  <p>Progres disimpan di browser perangkat ini (localStorage). Media ini nggak mengirim data ke mana-mana.</p>
+  <div class="deret-tombol"><a class="tombol tombol-tinta" href="index.html"><span data-ikon="rumah"></span> Depan</a></div>
+</section>
+</main>
+<footer class="kaki">Ekspedisi NAT v1.0 · 2026 · Rifat Saifulloh</footer>
+<script src="skrip/dasar.js"></script>
+</body>
+</html>
